@@ -1,0 +1,46 @@
+{
+  "notice": "FICTIONAL sample routine for trying out the commands. This is not a real team's choreography.",
+  "routines": {
+    "fictional-opener": {
+      "bpm": 100,
+      "notes": "fictional sample routine",
+      "moves": [
+        {
+          "name": "walk on + hit pose",
+          "start": 1,
+          "counts": 8,
+          "formation": "full team",
+          "note": "fictional sample move"
+        },
+        {
+          "name": "bharatanatyam section",
+          "start": 9,
+          "counts": 16,
+          "formation": "front line",
+          "note": "fictional sample move"
+        },
+        {
+          "name": "bhangra burst",
+          "start": 25,
+          "counts": 16,
+          "formation": "full team",
+          "note": "fictional sample move"
+        },
+        {
+          "name": "partner spins",
+          "start": 41,
+          "counts": 8,
+          "formation": "pairs",
+          "note": "fictional sample move"
+        },
+        {
+          "name": "ending pose",
+          "start": 49,
+          "counts": 8,
+          "formation": "full team",
+          "note": "fictional sample move"
+        }
+      ]
+    }
+  }
+}
