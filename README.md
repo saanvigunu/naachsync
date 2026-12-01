@@ -25,7 +25,7 @@ python 3, standard library only. data lives in `~/.naachsync/routines.json` (or 
 ```bash
 python3 naachsync.py --data mine.json new demo --bpm 120
 python3 naachsync.py --data mine.json add demo --name "intro" --start 1 --counts 8
-python3 naachsync.py --data mine.json add demo --name "chorus" --start 9 --counts 16 -x-formation "front line"
+python3 naachsync.py --data mine.json add demo --name "chorus" --start 9 --counts 16 --formation "front line"
 python3 naachsync.py --data mine.json add demo --name "bridge" --start 33 --counts 8
 ```
 
